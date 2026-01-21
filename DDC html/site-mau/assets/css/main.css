@@ -1,0 +1,13 @@
+/*=======================
+        General 
+=======================*/
+html,
+body {
+	font-size: 18px;
+}
+a{
+	text-decoration: none;
+}
+ul li{
+	list-style: none;
+}
